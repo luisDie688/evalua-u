@@ -1,4 +1,25 @@
+
+# Dependencias
 node_modules/
+
+# Variables de entorno y secretos
 .env
 .env.*
 !.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Archivos temporales
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Archivos de respaldo
+*.bak
+*.tmp
+
+# Cobertura de pruebas
+coverage/
