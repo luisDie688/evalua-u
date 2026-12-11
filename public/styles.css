@@ -1,0 +1,427 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #f4f6fa;
+    color: #202b3c;
+}
+
+.hidden { display: none !important; }
+
+.login-container {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #101d36, #244b78);
+}
+
+.login-card {
+    background: white;
+    width: 100%;
+    max-width: 420px;
+    padding: 40px;
+    border-radius: 18px;
+    box-shadow: 0 20px 60px #0003;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #183c68;
+}
+
+.brand-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: #2463a6;
+    color: white;
+    display: grid;
+    place-items: center;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.subtitle {
+    color: #8190a4;
+    font-size: 13px;
+    margin: 10px 0 25px;
+}
+
+.login-card h2 { margin-bottom: 8px; }
+
+.login-card form {
+    display: flex;
+    flex-direction: column;
+    margin-top: 25px;
+    gap: 10px;
+}
+
+label {
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dce2eb;
+    border-radius: 8px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #2463a6;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    padding: 13px;
+    font-weight: 600;
+}
+
+.login-card button {
+    margin-top: 15px;
+    background: #2463a6;
+    color: white;
+}
+
+.login-card button:hover { background: #194b83; }
+
+.login-card small {
+    display: block;
+    text-align: center;
+    color: #8995a5;
+    margin-top: 25px;
+}
+
+.error {
+    color: #d93636;
+    font-size: 13px;
+}
+
+.dashboard {
+    min-height: 100vh;
+    display: flex;
+}
+
+.sidebar {
+    width: 245px;
+    background: #14243c;
+    color: white;
+    padding: 25px 18px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-brand { color: white; margin-bottom: 45px; }
+
+.menu-label {
+    color: #8293ad;
+    font-size: 11px;
+    margin-bottom: 15px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.nav-item, .logout {
+    text-align: left;
+    background: transparent;
+    color: #cbd5e1;
+}
+
+.nav-item:hover, .nav-item.active {
+    background: #263e5e;
+    color: white;
+}
+
+.logout {
+    margin-top: auto;
+    color: #ffb5b5;
+}
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 30px;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.topbar .subtitle { margin: 0 0 5px; }
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+    gap: 5px;
+}
+
+.user-info small { color: #8290a3; }
+
+.welcome { margin-bottom: 25px; }
+.welcome p { color: #78869a; margin-top: 8px; }
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(130px, 1fr));
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.stat-card, .panel {
+    background: white;
+    border: 1px solid #e7ebf1;
+    border-radius: 12px;
+    padding: 23px;
+}
+
+.stat-card span {
+    display: block;
+    color: #8290a3;
+    font-size: 13px;
+}
+
+.stat-card strong {
+    display: block;
+    font-size: 30px;
+    margin-top: 12px;
+    color: #1d4d7e;
+}
+
+.panel p {
+    color: #78869a;
+    margin-top: 12px;
+}
+
+@media (max-width: 850px) {
+    .dashboard { flex-direction: column; }
+    .sidebar { width: 100%; }
+    .sidebar nav { display: grid; grid-template-columns: 1fr 1fr; }
+    .logout { margin-top: 20px; }
+    .stats { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 480px) {
+    .main-content { padding: 18px; }
+    .stats { grid-template-columns: 1fr; }
+}
+
+
+
+.module-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.module-header p {
+    color: #8290a3;
+    margin-top: 7px;
+}
+
+.primary-button {
+    background: #2463a6;
+    color: white;
+    padding: 12px 18px;
+}
+
+.primary-button:hover {
+    background: #194b83;
+}
+
+#universitySearch {
+    max-width: 400px;
+    margin-bottom: 25px;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+.data-table th,
+.data-table td {
+    padding: 16px 12px;
+    text-align: left;
+    border-bottom: 1px solid #e7ebf1;
+}
+
+.data-table th {
+    color: #8290a3;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.data-table td small {
+    display: block;
+    color: #8290a3;
+    margin-top: 5px;
+}
+
+.status {
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.active-status {
+    background: #e1f5e9;
+    color: #18834b;
+}
+
+.inactive-status {
+    background: #fce8e8;
+    color: #b83232;
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+.edit-button,
+.status-button {
+    padding: 8px 10px;
+    font-size: 12px;
+    background: #edf2f8;
+    color: #244b78;
+}
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: #101d3680;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+    z-index: 100;
+}
+
+.modal-card {
+    background: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 20px 60px #0003;
+}
+
+.modal-card p {
+    color: #8290a3;
+    margin: 10px 0 20px;
+}
+
+.modal-card label {
+    display: block;
+    margin: 15px 0 8px;
+}
+
+.modal-card input,
+.modal-card textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #dce2eb;
+    border-radius: 8px;
+}
+
+.modal-card textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.cancel-button {
+    background: #edf0f5;
+    color: #39475a;
+}
+
+@media (max-width: 600px) {
+    .module-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+
+
+.role-tag {
+    display: inline-block;
+    background: #eaf0f8;
+    color: #244b78;
+    padding: 5px 8px;
+    border-radius: 6px;
+    font-size: 11px;
+    margin: 2px;
+}
+
+#userSearch {
+    max-width: 400px;
+    margin-bottom: 25px;
+}
+
+
+.career-filters {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.career-filters input {
+    flex: 1;
+    min-width: 220px;
+}
+
+.career-filters select,
+.modal-card select {
+    padding: 12px;
+    border: 1px solid #dce2eb;
+    border-radius: 8px;
+    background: white;
+    min-width: 220px;
+}
+
+.modal-card select {
+    width: 100%;
+}
+
+#periodsTable {
+    margin-top: 10px;
+}
+
+#periodForm input[type="date"] {
+    width: 100%;
+}

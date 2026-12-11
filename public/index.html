@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EvaluaU | Sistema de evaluación docente</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <main class="login-container" id="loginView">
+        <section class="login-card">
+            <div class="brand">
+                <div class="brand-icon">E</div>
+                <h1>EvaluaU</h1>
+            </div>
+
+            <p class="subtitle">Sistema de evaluación docente</p>
+            <h2>Bienvenido</h2>
+            <p>Inicia sesión para continuar.</p>
+
+            <form id="loginForm">
+                <label for="email">Correo electrónico</label>
+                <input id="email" type="email" placeholder="usuario@universidad.edu" required>
+
+                <label for="password">Contraseña</label>
+                <input id="password" type="password" placeholder="Tu contraseña" required>
+
+                <button type="submit" id="loginButton">Iniciar sesión</button>
+                <p id="loginError" class="error"></p>
+            </form>
+
+            <small>EvaluaU © 2026</small>
+        </section>
+    </main>
+
+    <main id="dashboardView" class="dashboard hidden">
+        <aside class="sidebar">
+            <div class="brand sidebar-brand">
+                <div class="brand-icon">E</div>
+                <h2>EvaluaU</h2>
+            </div>
+
+            <p class="menu-label">MENÚ PRINCIPAL</p>
+            <nav>
+                <button class="nav-item active" data-section="inicio">Inicio</button>
+                <button class="nav-item" data-section="universidades">Universidades</button>
+                <button class="nav-item" data-section="usuarios">Usuarios</button>
+                <button class="nav-item" data-section="academico">Estructura académica</button>
+                <button class="nav-item" data-section="periodos">Periodos académicos</button>
+                <button class="nav-item" data-section="grupos">Grupos académicos</button>
+                <button class="nav-item" data-section="materias">Materias</button>
+                <button class="nav-item" data-section="encuestas">Encuestas</button>
+                <button class="nav-item" data-section="campanas">Campañas</button>
+                <button class="nav-item" data-section="reportes">Reportes</button>
+            </nav>
+
+            <button id="logoutButton" class="logout">Cerrar sesión</button>
+        </aside>
+
+        <section class="main-content">
+            <header class="topbar">
+                <div>
+                    <p class="subtitle">Panel de administración</p>
+                    <h2 id="sectionTitle">Inicio</h2>
+                </div>
+                <div class="user-info">
+                    <span id="userName">Usuario</span>
+                    <small id="userRole">Rol</small>
+                </div>
+            </header>
+
+            <section id="contentArea">
+                <div class="welcome">
+                    <h1>Bienvenido a EvaluaU</h1>
+                    <p>Administra y supervisa los procesos de evaluación docente.</p>
+                </div>
+
+                <div class="stats">
+                    <article class="stat-card">
+                        <span>Universidades</span>
+                        <strong>3</strong>
+                    </article>
+                    <article class="stat-card">
+                        <span>Usuarios</span>
+                        <strong>--</strong>
+                    </article>
+                    <article class="stat-card">
+                        <span>Campañas activas</span>
+                        <strong>--</strong>
+                    </article>
+                    <article class="stat-card">
+                        <span>Evaluaciones</span>
+                        <strong>--</strong>
+                    </article>
+                </div>
+
+                <article class="panel">
+                    <h3>Estado del sistema</h3>
+                    <p>La sesión está iniciada correctamente.</p>
+                    <p id="profileInfo"></p>
+                </article>
+            </section>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
